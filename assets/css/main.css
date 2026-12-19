@@ -24,6 +24,6 @@
   display: flex;
   align-items: center; /* Centrado vertical */
   justify-content: center; /* Centrado horizontal (opcional) */
-  height: 200px; /* O la altura que desees */
+  height: 300px; /* O la altura que desees */
   overflow: hidden; /* Para ocultar cualquier parte de la imagen que sobresalga */
 }
