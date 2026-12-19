@@ -28,7 +28,7 @@ layout: home
         <a href="{{ site.baseurl }}/category/{{folder | slugify}}">
           <div class="contenedor-imagen">
             <img src="{{site.baseurl}}/assets/images/{{folder}}.jpeg">
-            <div class="texto-centrado">{{ folder.author }}</div>
+            <div class="texto-centrado">{{ folder.title }}</div>
           </div>
         </a>        
   <ul>
