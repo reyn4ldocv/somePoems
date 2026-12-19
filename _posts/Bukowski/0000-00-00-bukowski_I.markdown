@@ -2,7 +2,7 @@
 layout: poema
 title:  "A la puta que se llevó mis poemas"
 date:   2026-01-01 00:00:00 +0000
-author: Charles Bukowski
+author: "Charles Bukowski"
 category: Bukowski
 audio: Bukowski-I
 ---

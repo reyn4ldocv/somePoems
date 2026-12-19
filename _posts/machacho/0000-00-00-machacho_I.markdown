@@ -2,7 +2,7 @@
 layout: poema
 title:  "Anoche cuando dormía"
 date:   2026-01-01 00:00:00 +0000
-author: Antonio Machacho
+author: "Antonio Machacho"
 category: Machado
 audio: Machacho-I
 ---
