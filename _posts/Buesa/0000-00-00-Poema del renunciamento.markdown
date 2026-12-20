@@ -1,27 +1,32 @@
 ---
 layout: poema
-title:  "Poema de la Despedida"
+title:  "Poema del Renunciamiento"
 date:   2026-01-01 00:00:00 +0000
 author: "José Ángel Buesa"
 category: Buesa
-audio: "Buesa - Poema de la despedida"
+audio: "Buesa - Poema del renunciamiento"
 ---    
-    Te digo adiós, y acaso te quiero todavía.
-    Quizá no he de olvidarte, pero te digo adiós.
-    No sé si me quisiste... No sé si te quería...
-    O tal vez nos quisimos demasiado los dos.
+    Pasarás por mi vida sin saber que pasaste.
+    Pasarás en silencio por mi amor y, al pasar,
+    fingiré una sonrisa como un dulce contraste
+    del dolor de quererte... y jamás lo sabrás.
 
-    Este cariño triste, y apasionado, y loco,
-    me lo sembré en el alma para quererte a ti.
-    No sé si te amé mucho... no sé si te amé poco;
-    pero sí sé que nunca volveré a amar así.
+    Soñaré con el nácar virginal de tu frente,
+    soñaré con tus ojos de esmeraldas de mar,
+    soñaré con tus labios desesperadamente,
+    soñaré con tus besos... y jamás lo sabrás.
 
-    Me queda tu sonrisa dormida en mi recuerdo,
-    y el corazón me dice que no te olvidaré;
-    pero, al quedarme solo, sabiendo que te pierdo,
-    tal vez empiezo a amarte como jamás te amé.
+    Quizás pases con otro que te diga al oído
+    esas frases que nadie como yo te dirá;
+    y, ahogando para siempre mi amor inadvertido,
+    te amaré más que nunca... y jamás lo sabrás.
 
-    Te digo adiós, y acaso, con esta despedida,
-    mi más hermoso sueño muere dentro de mí...
-    Pero te digo adiós, para toda la vida,
-    aunque toda la vida siga pensando en ti.
+    Yo te amaré en silencio... como algo inaccesible,
+    como un sueño que nunca lograré realizar;
+    y el lejano perfume de mi amor imposible
+    rozará tus cabellos... y jamás lo sabrás.
+
+    Y si un día una lágrima denuncia mi tormento,
+    -el tormento infinito que te debo ocultar-,
+    te diré sonriente: «No es nada... ha sido el viento».
+    Me enjugaré una lágrima... ¡y jamás lo sabrás!

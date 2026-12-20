@@ -1,29 +1,27 @@
 ---
 layout: poema
-title:  "Se equivocó la paloma"
+title:  "Poema de la Despedida"
 date:   2026-01-01 00:00:00 +0000
-author: "Rafael Alberti"
-category: Alberti
-audio: "Alberti - Se equivocó la paloma"
+author: "José Ángel Buesa"
+category: Buesa
+audio: "Buesa - Poema de la despedida"
 ---    
-    Se equivocó la paloma.
-    Se equivocaba. 
+    Te digo adiós, y acaso te quiero todavía.
+    Quizá no he de olvidarte, pero te digo adiós.
+    No sé si me quisiste... No sé si te quería...
+    O tal vez nos quisimos demasiado los dos.
 
-    Por ir al norte, fue al sur. 
-    Creyó que el trigo era agua. 
-    Se equivocaba. 
+    Este cariño triste, y apasionado, y loco,
+    me lo sembré en el alma para quererte a ti.
+    No sé si te amé mucho... no sé si te amé poco;
+    pero sí sé que nunca volveré a amar así.
 
-    Creyó que el mar era el cielo; 
-    que la noche la mañana. 
-    Se equivocaba. 
+    Me queda tu sonrisa dormida en mi recuerdo,
+    y el corazón me dice que no te olvidaré;
+    pero, al quedarme solo, sabiendo que te pierdo,
+    tal vez empiezo a amarte como jamás te amé.
 
-    Que las estrellas eran rocío; 
-    que la calor, la nevada. 
-    Se equivocaba. 
-
-    Que tu falda era tu blusa; 
-    que tu corazón su casa. 
-    Se equivocaba. 
-
-    (Ella se durmió en la orilla. 
-    Tú, en la cumbre de una rama) 
+    Te digo adiós, y acaso, con esta despedida,
+    mi más hermoso sueño muere dentro de mí...
+    Pero te digo adiós, para toda la vida,
+    aunque toda la vida siga pensando en ti.
