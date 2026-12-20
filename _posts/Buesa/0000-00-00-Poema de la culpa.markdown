@@ -4,7 +4,7 @@ title:  "Poema de la Despedida"
 date:   2026-01-01 00:00:00 +0000
 author: "José Ángel Buesa"
 category: Buesa
-audio: "Buesa - Poema de la despedida"
+audio: "Buesa - Poema de la Culpa"
 ---    
     Yo la amé, y era de otro, que también la quería. 
     Perdónala Señor, porque la culpa es mía. 
