@@ -4,7 +4,7 @@ title:  "Poema de la Despedida"
 date:   2026-01-01 00:00:00 +0000
 author: "José Ángel Buesa"
 category: Buesa
-audio: Buesa-PoemaDeLaDespedida
+audio: "Buesa - Poema de la despedida"
 ---    
     Te digo adiós, y acaso te quiero todavía.
     Quizá no he de olvidarte, pero te digo adiós.

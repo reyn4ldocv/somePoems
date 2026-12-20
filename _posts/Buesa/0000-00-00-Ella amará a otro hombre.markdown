@@ -4,7 +4,7 @@ title:  "Ella amará a otro hombre"
 date:   2026-01-01 00:00:00 +0000
 author: "José Ángel Buesa"
 category: Buesa
-audio: Buesa-EllaAmaraAOtroHombre
+audio: Buesa - Ella amará a otro hombre"
 ---    
     Ella amará a otro hombre.
     Yo voy lejos, andando hacia el olvido.
