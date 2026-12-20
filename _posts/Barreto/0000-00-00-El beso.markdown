@@ -1,0 +1,26 @@
+---
+layout: poema
+title:  "El beso"
+date:   2026-01-01 00:00:00 +0000
+author: "Federico Barreto"
+category: Barreto
+audio: "Barreto - El beso"
+---    
+    Con candoroso embeleso
+    y rebozando alegría,
+    me pides morena mía
+    que te diga... ¿Qué es un beso?
+
+    Un beso es el eco suave de un canto,
+    que más que canto es un himno sacrosanto
+    que imitar no puede el ave.
+
+    Un beso es el dulce idioma
+    con que hablan dos corazones,
+    que mezclan sus impresiones
+    como las flores su aroma.
+
+    Un beso es...no seas loca...
+    ¿Por qué me preguntas eso?
+    ¡Junta tu boca a mi boca
+    y sabrás lo que es un beso!
