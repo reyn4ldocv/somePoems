@@ -1,10 +1,10 @@
 ---
 layout: poema
-title:  "Viceversa"
+title:  "Uma vez amei"
 date:   2026-01-01 00:00:00 +0000
 author: "Francisco Pessoa"
 category: Pessoa
-audio: Pessoa - Uma vez amei
+audio: "Pessoa - Uma vez amei"
 ---    
     Se eu morrer novo,
     Sem poder publicar livro nenhum,
